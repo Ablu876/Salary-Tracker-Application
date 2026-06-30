@@ -1,0 +1,6 @@
+{
+  "name": "Salary Tracker",
+  "description": "A clean, minimal, and responsive salary tracking application inspired by Google Keep and Google Tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
